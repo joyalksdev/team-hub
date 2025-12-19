@@ -3,7 +3,7 @@ import Users from "./components/Users";
 import UserDetails from "./components/UserDetails";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import RootLayout from "./routes/RootLayout";
-import Home from "./pages/home";
+import Home from "./pages/Home";
 import About from "./pages/About";
 import Help from "./pages/Help";
 
